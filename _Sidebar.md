@@ -1,1 +1,0 @@
-https://github.com/acp-2219-g1-ace-are-bar-cas/parcial-2/wiki/Some-Topic-sub-page
